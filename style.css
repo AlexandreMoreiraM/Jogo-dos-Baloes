@@ -1,0 +1,31 @@
+div{
+    float: left;
+    width: auto;
+    height: 500px;
+    background-color: #fff;
+    border: solid 1px #a2a2a2;
+    margin-right: 5px;
+    }
+    span{
+        font-size: 40px;
+
+    }
+    #cronotab{
+        width: 140px;
+        height: 132px;
+    }
+    #cronotd{
+        background-image: url(../IMG/cronometro.png) ;
+        text-align: center;
+    }
+    #cronometro{
+        color: red;
+        font-size: 30px;
+    }
+    #cenario{
+        float: left;
+        width: 600px;
+        height: 500px;
+        background-image: url(../IMG/cenario.png);
+        background-position: bottom;
+    }
